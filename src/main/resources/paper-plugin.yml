@@ -1,0 +1,4 @@
+name: 'More Iron'
+version: '1.0-SNAPSHOT'
+main: at.xoola.moreIron.MoreIron
+api-version: '1.21'
